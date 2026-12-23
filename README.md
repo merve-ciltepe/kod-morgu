@@ -12,7 +12,8 @@ Programın çöktüyse belirtileri anlat. **Dr. Otopsi**, Kod Morgu'nun sıcak g
 Yalnızca Python 3.10+ gerekir; ek paket yok.
 
 ```bash
-cd odev/241478003-kod-morgu
+git clone https://github.com/merve-ciltepe/kod-morgu.git
+cd kod-morgu
 cp .env.example .env          # isteğe bağlı: OPENROUTER_API_KEY yaz (boşsa yalnızca kurallar modu)
 python3 src/server.py         # → http://localhost:8000
 ```
@@ -77,11 +78,9 @@ Kendi sesinle değiştirmek istersen aynı yola aynı adla yeni bir `.mp4` koyma
 ## Demo Video
 
 - 60–90 sn demo: **https://youtu.be/GeBrA78JbXE**
-- https://github.com/merve-ciltepe/repli-qa/blob/main/odev/241478003-kod-morgu/README.md
+- Bu proje YZM301 dersinde seyyah/repli-qa reposuna gönderildi (PR: https://github.com/seyyah/repli-qa/pull/14) ve sonradan kendi reposuna taşındı.
 
 ## AI Ajan Beyanı
-
-<!-- TASLAK: Gerçek olaylara dayanır. Teslimden önce kendi cümlelerinle düzenle ve bu satırı sil. -->
 
 Bu projede **Claude** (Anthropic) kodlama ajanı olarak, **Gemini** de karakter görselleri için kullanıldı. Ajan iskeleti, yönlendiriciyi, testleri, eval koşucusunu, arayüzü ve klip üretim scriptini yazdı. Alanı (Kod Morgu), Yol B'yi, reddetme oranı metriğinin eklenmesini ve karakteri ben seçtim; aşağıdaki hataları ve eksikleri ben yakaladım ya da ölçüm süreci ortaya çıkardı.
 
